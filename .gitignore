@@ -1,0 +1,13 @@
+# Bundler
+Gemfile.lock
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
