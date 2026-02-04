@@ -67,12 +67,14 @@ while user.life_points > 0 && (player1.life_points > 0 || player2.life_points > 
   end
 
   # Les ennemis ripostent
-  puts ""
-  puts "Les autres joueurs t'attaquent !"
-  puts ""
+  living_enemies = enemies.select { |enemy| enemy.life_points > 0 }
 
-  enemies.each do |enemy|
-    if enemy.life_points > 0
+  if living_enemies.any?
+    puts ""
+    puts "Les autres joueurs t'attaquent !"
+    puts ""
+
+    living_enemies.each do |enemy|
       enemy.attacks(user)
     end
   end
